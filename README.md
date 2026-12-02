@@ -1,6 +1,6 @@
 # Fábio Chagas
 
-**Engenheiro Front-end Sênior · Vue.js · Nuxt · TypeScript**
+**Engenheiro de Software | Front-end Sênior · Vue.js · Nuxt · TypeScript**
 
 Mais de 8 anos de experiência em front-end. Meu foco é arquitetura de front-end, Design Systems, performance e escalabilidade de aplicações web, com AI-Assisted Development e Spec-Driven Development (SDD).
 
