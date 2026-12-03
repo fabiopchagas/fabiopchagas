@@ -1,18 +1,20 @@
+![Interfaces simples. Arquitetura sólida.](assets/banner.png)
+
 # Fábio Chagas
 
-**Engenheiro de Software | Front-end Sênior · Vue.js · Nuxt · TypeScript**
+**Engenheiro de Software | Front-end Sênior · Vue.js · Nuxt · React · Next.js · TypeScript**
 
 Mais de 8 anos de experiência em front-end. Meu foco é arquitetura de front-end, Design Systems, performance e escalabilidade de aplicações web, com AI-Assisted Development e Spec-Driven Development (SDD).
 
 ## Como eu trabalho
 
-- **Arquitetura de front-end:** estrutura de projetos, padrões técnicos e organização de estado com Pinia e Vuex.
+- **Arquitetura de front-end:** estrutura de projetos, gerenciamento de estado com Pinia e Vuex, camada de integração com APIs e padrões de código para o time.
 - **Design Systems:** bibliotecas de componentes reutilizáveis, documentadas no Storybook, que padronizam a interface e aceleram o desenvolvimento de novas telas.
-- **Renderização e performance:** SSR e SSG com Nuxt, Core Web Vitals e SEO.
+- **Performance e escala:** SSR e SSG com Nuxt, Core Web Vitals, SEO e arquitetura preparada para o crescimento do produto e do time.
 - **Qualidade:** testes unitários com Jest e Vitest, testes de ponta a ponta com Cypress e acessibilidade (A11y).
 - **Segurança no front-end:** cuidado com dados sensíveis, sessões e entradas do usuário.
-- **Operação:** CI/CD, Docker, AWS e monitoramento em produção com Bugsnag, Grafana e Sentry.
-- **AI-Assisted Development e SDD:** especificações com requisitos, contratos de API e critérios de aceite como contexto para o Claude Code, com revisão de código e testes.
+- **Operação:** CI/CD, Docker, AWS e observabilidade em produção com Bugsnag, Grafana e Sentry.
+- **AI-Assisted Development e SDD:** especificações com requisitos, contratos de API e critérios de aceite como contexto para agentes de IA, com revisão de código e testes garantindo a qualidade.
 
 ## Stack principal
 
@@ -51,9 +53,18 @@ Mais de 8 anos de experiência em front-end. Meu foco é arquitetura de front-en
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
 
+**Também atuo com**
+
+![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+
+## IA aplicada ao desenvolvimento
+
+AI-Assisted Development · Spec-Driven Development (SDD) · Agentic Coding · Context Engineering · Prompt Engineering · Revisão de código gerado por IA · Geração de testes com IA
+
 ## Também conheço
 
-React · Next.js · GraphQL · Micro-frontends
+GraphQL · Micro-frontends
 
 ## Formação
 
